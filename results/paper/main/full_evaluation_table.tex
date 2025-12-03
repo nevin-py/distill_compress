@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering
+\caption{Comparison of knowledge distillation methods across sentiment analysis datasets. Results are mean $\pm$ std over 3 random seeds. Best results per dataset in \textbf{bold}.}
+\label{tab:main_results}
+\small
+\begin{tabular}{llccccc}
+\toprule
+Dataset & Model & Params & Compression & Accuracy (\%) & Retention (\%) & Latency (ms) \\
+\midrule
+COLA & kan & 169K & 646$\times$ & \textbf{69.3 $\pm$ 0.1} & \textbf{126.5 $\pm$ 0.2} & 1.65 \\
+ & simple-mlp & 724K & 151$\times$ & 68.0 $\pm$ 0.8 & 124.2 $\pm$ 1.5 & 1.37 \\
+\midrule
+IMDB & kan & 169K & 646$\times$ & \textbf{84.5 $\pm$ 0.2} & \textbf{91.9 $\pm$ 0.2} & 0.89 \\
+ & simple-mlp & 724K & 151$\times$ & 82.9 $\pm$ 0.1 & 90.2 $\pm$ 0.1 & 0.29 \\
+\midrule
+ROTTEN_TOMATOES & simple-mlp & 724K & 151$\times$ & \textbf{76.0 $\pm$ 0.6} & \textbf{93.1 $\pm$ 0.7} & 1.17 \\
+ & kan & 169K & 646$\times$ & 74.7 $\pm$ 0.5 & 91.6 $\pm$ 0.6 & 1.28 \\
+\midrule
+SST2 & simple-mlp & 724K & 151$\times$ & \textbf{81.0 $\pm$ 0.3} & \textbf{92.2 $\pm$ 0.4} & 1.09 \\
+ & kan & 169K & 646$\times$ & 80.5 $\pm$ 0.2 & 91.6 $\pm$ 0.2 & 0.81 \\
+\bottomrule
+\end{tabular}
+\end{table*}

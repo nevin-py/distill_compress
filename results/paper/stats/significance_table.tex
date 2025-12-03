@@ -1,0 +1,19 @@
+\begin{table*}[t]
+\centering
+\caption{Statistical significance tests comparing KAN with baselines. Effect size (Cohen's d): small ($|d|<0.2$), medium ($0.2 \leq |d| < 0.8$), large ($|d| \geq 0.8$). $^{*}$: $p < 0.05$, $^{**}$: $p < 0.01$.}
+\label{tab:significance}
+\small
+\begin{tabular}{llcccc}
+\toprule
+Dataset & Comparison & t-stat & p-value & Cohen's d & 95\% CI (diff) \\
+\midrule
+IMDB & kan vs simple-mlp & 12.434 & 0.0064$^{**}$ & 11.358 & [1.38, 1.83] \\
+\midrule
+SST2 & kan vs simple-mlp & -1.512 & 0.2697 & -1.372 & [-1.03, 0.00] \\
+\midrule
+ROTTEN_TOMATOES & kan vs simple-mlp & -2.199 & 0.1590 & -1.820 & [-2.25, -0.28] \\
+\midrule
+COLA & kan vs simple-mlp & 1.982 & 0.1859 & 1.748 & [0.00, 2.01] \\
+\bottomrule
+\end{tabular}
+\end{table*}

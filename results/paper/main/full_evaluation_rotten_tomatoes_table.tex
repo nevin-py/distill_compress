@@ -1,0 +1,14 @@
+\begin{table}[h]
+\centering
+\caption{Results on ROTTEN_TOMATOES dataset. Mean $\pm$ std over 3 seeds.}
+\label{tab:rotten_tomatoes_results}
+\small
+\begin{tabular}{lcccc}
+\toprule
+Model & Accuracy (\%) & Retention (\%) & Latency (ms) & Compression \\
+\midrule
+simple-mlp & \textbf{75.98 $\pm$ 0.61} & 93.10 $\pm$ 0.74 & 1.17 & 151$\times$ \\
+kan & 74.73 $\pm$ 0.51 & 91.57 $\pm$ 0.62 & 1.28 & 646$\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}

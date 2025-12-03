@@ -1,0 +1,13 @@
+\begin{table}[t]
+\centering
+\caption{Comparison of knowledge distillation methods across sentiment analysis datasets.}
+\label{tab:results}
+\begin{tabular}{lccccc}
+\toprule
+Model & Params & Compression & Accuracy (\%) & Retention (\%) & Latency (ms) \\
+\midrule
+kan (sst2) & 0.2M & 646x & 55.0 ± 0.0 & 62.5 ± 0.0 & 2.71 \\
+simple-mlp (sst2) & 0.7M & 151x & 54.0 ± 0.0 & 61.4 ± 0.0 & 0.97 \\
+\bottomrule
+\end{tabular}
+\end{table}

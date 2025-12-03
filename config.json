@@ -1,0 +1,41 @@
+{
+    "project_name": "distill_compress",
+    "description": "Distillation-Based Knowledge Compression for Sentiment Analysis",
+    
+    "teacher": {
+        "model_name": "bert-base-uncased",
+        "num_labels": 2,
+        "distillation_layers": [3, 6, 9, 12]
+    },
+    
+    "student": {
+        "hidden_dim": 128,
+        "num_labels": 2,
+        "num_intermediate_layers": 4,
+        "use_pretrained_embeddings": true
+    },
+    
+    "distillation": {
+        "temperature": 4.0,
+        "alpha_ce": 0.1,
+        "alpha_kd": 0.4,
+        "alpha_layer": 0.5
+    },
+    
+    "training": {
+        "batch_size": 32,
+        "max_length": 128,
+        "teacher_epochs": 3,
+        "teacher_lr": 2e-5,
+        "student_epochs": 10,
+        "student_lr": 1e-3,
+        "weight_decay": 0.01,
+        "early_stopping_patience": 3
+    },
+    
+    "data": {
+        "dataset": "imdb",
+        "train_subset": null,
+        "test_subset": null
+    }
+}

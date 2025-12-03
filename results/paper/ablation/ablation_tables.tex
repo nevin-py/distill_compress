@@ -1,0 +1,54 @@
+% Ablation Study Tables
+
+\begin{table}[h]
+\centering
+\caption{Impact of hidden dimension on KAN performance. Fixed: num\_basis=5, num\_layers=2.}
+\label{tab:ablation_hidden}
+\small
+\begin{tabular}{cccc}
+\toprule
+Hidden Dim & Params & Accuracy (\%) & Compression \\
+\midrule
+32 & 105K & 70.41 $\pm$ 1.72 & 1047$\times$ \\
+48 & 136K & 71.90 $\pm$ 0.80 & 807$\times$ \\
+64 & 169K & 71.83 $\pm$ 0.46 & 646$\times$ \\
+96 & 244K & 74.04 $\pm$ 1.04 & 448$\times$ \\
+128 & 330K & \textbf{74.62 $\pm$ 0.84} & 332$\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Impact of number of basis functions on KAN performance. Fixed: hidden\_dim=64, num\_layers=2.}
+\label{tab:ablation_basis}
+\small
+\begin{tabular}{cccc}
+\toprule
+Num Basis & Params & Accuracy (\%) & Compression \\
+\midrule
+3 & 165K & \textbf{73.43 $\pm$ 0.94} & 662$\times$ \\
+4 & 167K & 71.98 $\pm$ 1.13 & 654$\times$ \\
+5 & 169K & 71.83 $\pm$ 0.46 & 646$\times$ \\
+6 & 171K & 71.37 $\pm$ 2.23 & 639$\times$ \\
+8 & 176K & 73.32 $\pm$ 0.52 & 624$\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Impact of network depth on KAN performance. Fixed: hidden\_dim=64, num\_basis=5.}
+\label{tab:ablation_layers}
+\small
+\begin{tabular}{cccc}
+\toprule
+Num Layers & Params & Accuracy (\%) & Compression \\
+\midrule
+1 & 159K & \textbf{73.09 $\pm$ 1.52} & 689$\times$ \\
+2 & 169K & 71.83 $\pm$ 0.46 & 646$\times$ \\
+3 & 180K & 70.57 $\pm$ 0.66 & 609$\times$ \\
+4 & 190K & 68.58 $\pm$ 1.96 & 575$\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}
